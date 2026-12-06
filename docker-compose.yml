@@ -1,0 +1,8 @@
+services:
+  pylucene:
+    image: coady/pylucene:latest
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    entrypoint: ["python", "pylucene_indexer.py"]
+    command: ["build"]

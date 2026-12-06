@@ -1,2 +1,3 @@
 requests
 playwright
+pyspark==4.3.0

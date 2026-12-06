@@ -23,15 +23,15 @@ SEARCH_FIELDS = (
 
 # Boost fields that are especially useful for identifying a book
 FIELD_WEIGHTS = {
-    "title": 8.0,
-    "authors": 4.0,
+    "title": 3.0,
+    "authors": 2.0,
     "description": 0.5,
-    "genres": 1.25,
+    "genres": 1.0,
     "series": 1.0,
     "language": 0.5,
     "format": 0.5,
-    "isbn": 2.0,
-    "year": 4.0,
+    "isbn": 10.0,
+    "year": 2.0,
 }
 
 TOKEN_RE = re.compile(r"[^\W_]+", re.UNICODE)
